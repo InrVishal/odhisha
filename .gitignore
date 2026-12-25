@@ -46,3 +46,12 @@ next-env.d.ts
 /test-results
 /playwright-report
 /lhci_reports
+.env
+.env.*
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.next/
+.venv/
+venv/
