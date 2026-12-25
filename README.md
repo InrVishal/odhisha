@@ -4,7 +4,7 @@ NightShift pools idle GPUs from gaming PCs, cyber cafés and college labs into o
 
 **[Live demo →](https://nightshift-ten-iota.vercel.app)**
 
-<!-- ![NightShift](docs/screenshot.png) -->
+![NightShift pricing calculator showing a full cost breakdown](docs/screenshot.png)
 
 **Status: prototype, phase 7 of 9 done.** Payments, UPI payouts and GPU EMI are simulated ("demo mode") and will stay that way in this prototype.
 
@@ -46,3 +46,7 @@ The local PGlite database in `./.pglite` migrates itself. To log in, enter any e
 - [SECURITY.md](SECURITY.md) — each security control, where it lives, and the test that proves it
 - [TESTING.md](TESTING.md) — every suite and the one command that runs it
 - [docs/BUILD_BRIEF.md](docs/BUILD_BRIEF.md) — the original brief
+
+## License
+
+[MIT](LICENSE)
